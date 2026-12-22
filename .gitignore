@@ -1,0 +1,5 @@
+# blog (spruce-fx-scale) local ignores
+*.bak
+build/
+.env
+data/
