@@ -1,0 +1,6 @@
+# blog (spruce-fx-scale): Work in progress — mostly for my own workflow.
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - '6379:6379'
